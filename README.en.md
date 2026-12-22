@@ -4,7 +4,7 @@
 </picture>
 
 <div align="center">
-  <p>I build AI products. One question I keep asking is <strong>“Could we save the user a step?”</strong></p>
+  <p>I build tools for everyday work and write about choosing models, designing agents, and deciding which tasks to leave to people.</p>
   <p><code>AI Products</code>　<code>Interaction Design</code>　<code>Productivity</code></p>
   <sub><a href="https://github.com/luoqihui-ai">简体中文</a>　·　<strong>English</strong></sub>
 </div>

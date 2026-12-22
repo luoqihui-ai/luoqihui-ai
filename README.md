@@ -4,7 +4,7 @@
 </picture>
 
 <div align="center">
-  <p>做 AI 产品时，我常问自己，<strong>这一步能不能帮用户省掉？</strong></p>
+  <p>我做办公工具，也写模型怎么选、Agent 怎么设计、人和 AI 怎么分工。</p>
   <p><code>AI 产品</code>　<code>交互设计</code>　<code>办公效率</code></p>
   <sub><strong>简体中文</strong>　·　<a href="https://github.com/luoqihui-ai/luoqihui-ai/blob/main/README.en.md">English</a></sub>
 </div>
