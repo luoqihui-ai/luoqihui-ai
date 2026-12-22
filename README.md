@@ -17,7 +17,18 @@
 
 **[查看源码 ↗](https://github.com/luoqihui-ai/xiaoyan-work)**　·　[本地运行指南](https://github.com/luoqihui-ai/xiaoyan-work#运行和测试)　·　[反馈建议](https://github.com/luoqihui-ai/xiaoyan-work/issues)
 
-## ✍️ 产品笔记
+## ✍️ 写作
+
+微信公众号「**启启hui**」
+
+- [别再用一个大模型干所有的活了：我的 AI 模型选型调研](https://mp.weixin.qq.com/s/bFod-ckgJw3eLzbfF0k8aQ)
+- [IDE 的终局，不是更聪明的 IDE](https://mp.weixin.qq.com/s/52hm9MuBMdYrLTVAn8uDbA)
+- [原来我只是会问 AI，还没有真正学会与 AI 协作](https://mp.weixin.qq.com/s/SVmqRfm6SO7LqEG9aBQi2Q)
+- [当人人都能搭建 Agent，真正的产品能力是什么？](https://mp.weixin.qq.com/s/3GPECWz7hSb04emPpXenjA)
+- [AI 一本正经地胡说八道：你真的能分辨它说的是真话还是假话吗？](https://mp.weixin.qq.com/s/6TJ3A6hB8WN1j074HzS5xA)
+- [大模型选型，简单问题也用最贵的大模型，这笔账划算吗？](https://mp.weixin.qq.com/s/zof4wtoKwJ1NVZQV7AQp8w)
+
+## 📝 产品笔记
 
 <details>
 <summary><strong>为什么把「归档已有合同」放在「起草合同」旁边？</strong></summary>

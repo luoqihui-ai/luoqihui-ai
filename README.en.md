@@ -17,7 +17,18 @@ Both routes lead to the same contract register. To plan renewals, select **Expir
 
 **[Source code ↗](https://github.com/luoqihui-ai/xiaoyan-work)**　·　[Run locally (中文)](https://github.com/luoqihui-ai/xiaoyan-work#运行和测试)　·　[Feedback](https://github.com/luoqihui-ai/xiaoyan-work/issues)
 
-## ✍️ Product notes
+## ✍️ Writing
+
+Published in Chinese on WeChat under **启启hui**.
+
+- [Stop Using One Model for Everything — How I Compared AI Models for Different Tasks](https://mp.weixin.qq.com/s/bFod-ckgJw3eLzbfF0k8aQ)
+- [The Future of the IDE Isn’t a Smarter IDE](https://mp.weixin.qq.com/s/52hm9MuBMdYrLTVAn8uDbA)
+- [I Knew How to Ask AI Questions. I Hadn’t Learned How to Work With It.](https://mp.weixin.qq.com/s/SVmqRfm6SO7LqEG9aBQi2Q)
+- [When Anyone Can Build an Agent, Which Product Skills Really Matter?](https://mp.weixin.qq.com/s/3GPECWz7hSb04emPpXenjA)
+- [When AI Sounds Convincing but Gets It Wrong, Can You Tell Fact from Fiction?](https://mp.weixin.qq.com/s/6TJ3A6hB8WN1j074HzS5xA)
+- [Is the Most Expensive AI Model Worth It for Simple Tasks?](https://mp.weixin.qq.com/s/zof4wtoKwJ1NVZQV7AQp8w)
+
+## 📝 Product notes
 
 <details>
 <summary><strong>Why put “File a signed contract” next to “Draft a contract”?</strong></summary>
