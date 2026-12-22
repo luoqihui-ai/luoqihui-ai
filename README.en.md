@@ -1,0 +1,42 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hello-en-dark.svg">
+  <img src="./assets/hello-en.svg" width="100%" alt="Hi, I’m Qihui Luo. AI Product Manager and Creator.">
+</picture>
+
+<div align="center">
+  <p>I build AI products. One question I keep asking is <strong>“Could we save the user a step?”</strong></p>
+  <p><code>AI Products</code>　<code>Interaction Design</code>　<code>Productivity</code></p>
+  <sub><a href="https://github.com/luoqihui-ai">简体中文</a>　·　<strong>English</strong></sub>
+</div>
+
+## <img src="./assets/xiaoyan.svg" width="32" alt=""> [Xiaoyan 3.0](https://github.com/luoqihui-ai/xiaoyan-work) · Contract workspace
+
+Starting a contract? Choose a template, fill in the details and download a Word draft. Already have a signed copy? Upload it, confirm the key details and file it directly.
+
+Both routes lead to the same contract register. To plan renewals, select **Expiring soon** to see which contracts end in the next 30 days.
+
+**[Source code ↗](https://github.com/luoqihui-ai/xiaoyan-work)**　·　[Run locally (中文)](https://github.com/luoqihui-ai/xiaoyan-work#运行和测试)　·　[Feedback](https://github.com/luoqihui-ai/xiaoyan-work/issues)
+
+## ✍️ Product notes
+
+<details>
+<summary><strong>Why put “File a signed contract” next to “Draft a contract”?</strong></summary>
+
+You’ve just taken over a project. Someone sends you a signed PDF. You open the contract tool and it asks you to pick a template. Which one? You don’t need any of them.
+
+Xiaoyan puts both options side by side. New contracts start with a template. Signed contracts start with the original file. You still confirm the contract number, parties and dates, but you can skip creating a draft and retyping the terms.
+
+**What does the person already have in hand?** That tells me where the workflow should start.
+
+</details>
+
+<details>
+<summary><strong>Why does an internal note appear in Excel but stay out of Word?</strong></summary>
+
+“Check the budget with purchasing before renewal.” That’s a useful reminder for a colleague. It would look odd in a contract sent to a client.
+
+Xiaoyan gives internal notes and additional terms separate fields. You can search internal notes in the register, and they travel with the Excel export. They stay out of the Word draft.
+
+When designing a form, I think about who fills it in and **who will eventually read each answer.**
+
+</details>

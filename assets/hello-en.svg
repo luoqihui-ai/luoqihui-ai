@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-labelledby="title desc">
+<title id="title">Hi, I’m Qihui Luo · AI Product Manager &amp; Creator</title>
+<desc id="desc">Xiaoyan watches a paper airplane glide over the clouds.</desc>
+<defs>
+  <linearGradient id="sky" x1="0%" y1="60%" x2="100%" y2="0%">
+    <stop stop-color="#d7e7ff"/><stop offset=".4" stop-color="#eff6ff"/><stop offset=".65" stop-color="#e9f5ff"/><stop offset="1" stop-color="#b5d8ff"/>
+  </linearGradient>
+  <linearGradient id="wing" x1="90%" y1="0%" x2="21%" y2="87%">
+    <stop stop-color="#c3f1ff"/><stop offset=".32" stop-color="#7bbaff"/><stop offset="1" stop-color="#3875f4"/>
+  </linearGradient>
+  <clipPath id="frame"><rect width="900" height="200" rx="21"/></clipPath>
+  <pattern id="paper" width="20" height="20" patternUnits="userSpaceOnUse">
+    <circle cx="9" cy="10" r=".95" fill="#6194e8" opacity=".22"/>
+  </pattern>
+</defs>
+<style>
+  @keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(4px,-5px)}}
+  @keyframes write{from{stroke-dashoffset:220}to{stroke-dashoffset:0}}
+  @keyframes fly{from{stroke-dashoffset:56}to{stroke-dashoffset:0}}
+  @media (prefers-reduced-motion:no-preference){
+    #plane{animation:drift 3.8s ease-in-out 1}
+    #accent{animation:write .85s ease-out both}
+    #trail{animation:fly 3.8s ease-out 1}
+  }
+</style>
+<g clip-path="url(#frame)">
+  <rect width="900" height="200" fill="url(#sky)"/>
+  <rect width="900" height="200" fill="url(#paper)"/>
+  <path fill="#cfe5ff" d="M-15 73 Q32 62 57 104Q88 88 109 118Q151 100 175 157Q212 142 244 182Q269 171 303 200H-15ZM684 200Q692 176 741 174Q745 149 792 144Q810 108 843 113Q873 67 914 77V206Z"/>
+  <path fill="#fff" opacity=".8" d="M-8 100Q35 94 49 133Q80 115 109 144Q165 110 201 171Q225 158 257 186Q292 179 317 205H-8ZM712 209Q746 164 782 177Q806 134 846 149Q873 105 913 119V205Z"/>
+  <g transform="translate(86 68) rotate(-8 53 40)">
+    <ellipse cx="55" cy="57" rx="47" ry="21" fill="#fff"/>
+    <g transform="scale(.126)"><path fill="#14284B" fill-rule="evenodd" d="M0 430C0 245 77 115 223 115C415 115 492 296 656 296C713 296 751 274 786 236Q791 231 799 237C840 266 864 346 864 435C864 570 800 628 683 636Q641 639 540 639H275Q185 639 155 636C51 626 0 549 0 430ZM243 312a30 30 0 0 1 30 30v80a30 30 0 0 1 -60 0v-80a30 30 0 0 1 30 -30ZM389 312a30 30 0 0 1 30 30v80a30 30 0 0 1 -60 0v-80a30 30 0 0 1 30 -30Z"/><path fill="#3068F4" d="M806 50C806 135 748 260 654 260C596 260 559 227 559 180C559 132 596 99 640 79C688 58 730 42 773 16C795 3 806 8 806 50Z"/></g>
+  </g>
+  <path fill="#f8fcff" d="M-8 153 Q17 141 31 153Q55 117 99 146Q142 125 169 155Q198 140 226 175Q247 172 270 203H-8ZM750 202Q786 168 811 185Q833 138 879 162Q908 141 915 161V205Z"/>
+  <path id="trail" fill="none" stroke="#6598f9" stroke-width="2.3" stroke-linecap="round" stroke-dasharray="5 9" d="M544 217C592 154 707 201 693 138C685 102 645 132 665 149C690 170 744 121 765 96"/>
+  <g id="plane" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#4079e6" opacity=".14" d="M722 88L848 34L807 133L771 118L746 137L750 103Z"/>
+    <path fill="#ffffff" stroke="#2e67ea" stroke-width="2.4" d="M712 78L846 25L800 123L767 108L744 128L747 94Z"/>
+    <path fill="#174dbd" d="M745 127L767 108L756 103Z"/>
+    <path fill="#7db6ff" stroke="#2863df" stroke-width="1.6" d="M747 94L846 25L755 101L744 128Z"/>
+    <path fill="url(#wing)" stroke="#2964de" stroke-width="2" d="M755 101L846 25L800 123Z"/>
+    <path d="M768 99L827 48" stroke="#fff" stroke-width="1.8" opacity=".64"/>
+  </g>
+  <path transform="translate(75 63) scale(1.1)" fill="#ffbe48" d="M0-12C1.6-3 2-2 10 0Q2 1 0 12Q-2 1-10 0Q-2-1 0-12Z"/><path transform="translate(219 86) scale(0.8)" fill="#2e67ea" d="M0-12C1.6-3 2-2 10 0Q2 1 0 12Q-2 1-10 0Q-2-1 0-12Z"/><path transform="translate(194 40) scale(0.4)" fill="#6598f9" d="M0-12C1.6-3 2-2 10 0Q2 1 0 12Q-2 1-10 0Q-2-1 0-12Z"/><path transform="translate(666 52) scale(1)" fill="#ffbe48" d="M0-12C1.6-3 2-2 10 0Q2 1 0 12Q-2 1-10 0Q-2-1 0-12Z"/><path transform="translate(839 127) scale(0.7)" fill="#ffbe48" d="M0-12C1.6-3 2-2 10 0Q2 1 0 12Q-2 1-10 0Q-2-1 0-12Z"/><path transform="translate(48 80) scale(0.4)" fill="#6598f9" d="M0-12C1.6-3 2-2 10 0Q2 1 0 12Q-2 1-10 0Q-2-1 0-12Z"/>
+  <g fill="#6598f9"><circle cx="140" cy="40" r="3"/><circle cx="867" cy="77" r="3"/><circle cx="235" cy="132" r="2.5"/><circle cx="687" cy="78" r="2"/></g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-weight="700" font-size="49" fill="#12264b">
+    <text x="450" y="105" font-family="Arial, sans-serif" text-anchor="middle" letter-spacing="-1.5">Hi, I’m <tspan fill="#215fe2">Qihui Luo</tspan></text>
+  </g>
+  <path id="accent" d="M420 118Q527 106 626 114" fill="none" stroke="#ffbe48" stroke-width="5" stroke-linecap="round" stroke-dasharray="220"/>
+  <text x="451" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="15.5" letter-spacing="2.6" font-weight="bold" fill="#344f7c">AI PRODUCT MANAGER · CREATOR</text>
+</g>
+</svg>

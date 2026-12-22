@@ -1,0 +1,42 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hello-dark.svg">
+  <img src="./assets/hello.svg" width="100%" alt="你好，我是罗启惠。AI 产品经理与创造者。">
+</picture>
+
+<div align="center">
+  <p>做 AI 产品时，我常问自己，<strong>这一步能不能帮用户省掉？</strong></p>
+  <p><code>AI 产品</code>　<code>交互设计</code>　<code>办公效率</code></p>
+  <sub><strong>简体中文</strong>　·　<a href="https://github.com/luoqihui-ai/luoqihui-ai/blob/main/README.en.md">English</a></sub>
+</div>
+
+## <img src="./assets/xiaoyan.svg" width="32" alt=""> [小砚 3.0](https://github.com/luoqihui-ai/xiaoyan-work) · 合同工作台
+
+起草新合同时，选个模板，填好信息，就能下载 Word 草稿。合同已经签好了？上传签署件，核对信息后直接归档。
+
+草稿和签署件都在同一份台账里。准备续签时，点一下「即将到期」，就能查到未来 30 天内到期的合同。
+
+**[查看源码 ↗](https://github.com/luoqihui-ai/xiaoyan-work)**　·　[本地运行指南](https://github.com/luoqihui-ai/xiaoyan-work#运行和测试)　·　[反馈建议](https://github.com/luoqihui-ai/xiaoyan-work/issues)
+
+## ✍️ 产品笔记
+
+<details>
+<summary><strong>为什么把「归档已有合同」放在「起草合同」旁边？</strong></summary>
+
+想象一下，你刚接手一个项目，收到一份双方已经盖好章的 PDF。打开合同工具，第一步却是选模板。选哪一个？其实，哪一个都用不上。
+
+在小砚里，这两个按钮并排放着。新合同从模板开始，签好的合同从原件开始。后者仍然要核对编号、签约方和日期，但省去了新建草稿、重填条款的麻烦。
+
+**用户手上已经有了什么？** 想清楚这一点，才知道流程该从哪一步开始。
+
+</details>
+
+<details>
+<summary><strong>同一条备注，为什么能进 Excel，却不能进 Word？</strong></summary>
+
+「续签前先找采购确认预算。」这句话对经办人很重要，放进发给对方的合同正文里却很奇怪。
+
+所以小砚把「内部备注」和「补充约定」分开。内部备注能在台账里搜索，也会随 Excel 一起导出。生成 Word 草稿时，它不会出现在合同正文里。
+
+设计表单时，我既关心谁来填，也关心**最后谁会读到这些内容**。
+
+</details>
