@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hello-dark.svg">
-  <img src="./assets/hello.svg" width="100%" alt="你好，我是罗启惠。AI 产品经理与创造者。">
+  <img src="./assets/hello.svg" width="100%" alt="你好，我是启启hui。AI 产品经理与创造者。">
 </picture>
 
 <div align="center">
