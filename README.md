@@ -4,10 +4,18 @@
 </picture>
 
 <div align="center">
-  <p>我做「小砚」，也写 AI 产品笔记。</p>
+  <p>我做「氢研智策」和「小砚」，也写 AI 产品笔记。</p>
   <p><code>AI 产品</code>　<code>交互设计</code>　<code>办公效率</code></p>
   <sub><strong>简体中文</strong>　·　<a href="https://github.com/luoqihui-ai/luoqihui-ai/blob/main/README.en.md">English</a></sub>
 </div>
+
+## <img src="./assets/h2-insight.svg" width="32" alt=""> [氢研智策](https://github.com/luoqihui-ai/h2-insight) · 氢能项目可研工作台
+
+输入一段氢能项目描述，核对提取的关键信息，确认九章大纲，就能逐章生成可行性研究报告。
+
+只想修改技术方案这一章？可以直接编辑正文，也可以写下修改意见，让 AI 单独重写这一章。定稿后，导出 Word 文档。
+
+**[查看源码 ↗](https://github.com/luoqihui-ai/h2-insight)**　·　[本地运行指南](https://github.com/luoqihui-ai/h2-insight#在本地启动)　·　[反馈建议](https://github.com/luoqihui-ai/h2-insight/issues)
 
 ## <img src="./assets/xiaoyan.svg" width="32" alt=""> [小砚 3.0](https://github.com/luoqihui-ai/xiaoyan-work) · 合同工作台
 

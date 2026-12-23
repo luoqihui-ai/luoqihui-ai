@@ -4,10 +4,18 @@
 </picture>
 
 <div align="center">
-  <p>I build Xiaoyan and write about AI product design.</p>
+  <p>I build H₂ Insight and Xiaoyan. I also write about AI product design.</p>
   <p><code>AI Products</code>　<code>Interaction Design</code>　<code>Productivity</code></p>
   <sub><a href="https://github.com/luoqihui-ai">简体中文</a>　·　<strong>English</strong></sub>
 </div>
+
+## <img src="./assets/h2-insight.svg" width="32" alt=""> [H₂ Insight](https://github.com/luoqihui-ai/h2-insight) · Feasibility studies for hydrogen projects
+
+Describe a hydrogen project, review the key details and confirm the nine-chapter outline. H₂ Insight then drafts the report one chapter at a time.
+
+Need to revise the technical plan? Edit the text directly or ask AI to rewrite just that chapter based on your feedback. Export the finished report to Word.
+
+**[Source code ↗](https://github.com/luoqihui-ai/h2-insight)**　·　[Run locally (中文)](https://github.com/luoqihui-ai/h2-insight#在本地启动)　·　[Feedback](https://github.com/luoqihui-ai/h2-insight/issues)
 
 ## <img src="./assets/xiaoyan.svg" width="32" alt=""> [Xiaoyan 3.0](https://github.com/luoqihui-ai/xiaoyan-work) · Contract workspace
 
