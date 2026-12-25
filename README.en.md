@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hello-en-dark.svg">
-  <img src="./assets/hello-en.svg" width="100%" alt="Hi, I’m Qihui Luo. AI Product Manager and Creator.">
+  <img src="./assets/hello-en.svg" width="100%" alt="Hi, I’m 启启hui. AI Product Manager and Creator.">
 </picture>
 
 <div align="center">
