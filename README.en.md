@@ -6,6 +6,7 @@
 <div align="center">
   <p>I build H₂ Insight and Xiaoyan. I also write about AI product design.</p>
   <p><code>AI Products</code>　<code>Interaction Design</code>　<code>Productivity</code></p>
+  <p><a href="https://luoqihui-ai.github.io/"><strong>Visit my website ↗</strong></a></p>
   <sub><a href="https://github.com/luoqihui-ai">简体中文</a>　·　<strong>English</strong></sub>
 </div>
 

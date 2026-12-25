@@ -6,6 +6,7 @@
 <div align="center">
   <p>我做「氢研智策」和「小砚」，也写 AI 产品笔记。</p>
   <p><code>AI 产品</code>　<code>交互设计</code>　<code>办公效率</code></p>
+  <p><a href="https://luoqihui-ai.github.io/"><strong>访问个人网站 ↗</strong></a></p>
   <sub><strong>简体中文</strong>　·　<a href="https://github.com/luoqihui-ai/luoqihui-ai/blob/main/README.en.md">English</a></sub>
 </div>
 
