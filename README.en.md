@@ -9,13 +9,13 @@
   <sub><a href="https://github.com/luoqihui-ai">简体中文</a>　·　<strong>English</strong></sub>
 </div>
 
-## <img src="./assets/h2-insight.svg" width="32" alt=""> [H₂ Insight](https://github.com/luoqihui-ai/h2-insight) · Feasibility studies for hydrogen projects
+## <img src="./assets/h2-insight.svg" width="32" alt=""> [H₂ Insight](https://h2-insight.congenialbrush256.chatgpt.site/) · Feasibility studies for hydrogen projects
 
-Describe a hydrogen project, review the key details and confirm the nine-chapter outline. H₂ Insight then drafts the report one chapter at a time.
+Try a sample hydrogen project, review its nine-chapter outline, edit the report and export it to Word.
 
-Need to revise the technical plan? Edit the text directly or ask AI to rewrite just that chapter based on your feedback. Export the finished report to Word.
+No sign-up required. The demo uses templates and saves changes in your browser. The full source includes AI integration.
 
-**[Source code ↗](https://github.com/luoqihui-ai/h2-insight)**　·　[Run locally (中文)](https://github.com/luoqihui-ai/h2-insight#在本地启动)　·　[Feedback](https://github.com/luoqihui-ai/h2-insight/issues)
+**[Try online ↗](https://h2-insight.congenialbrush256.chatgpt.site/)**　·　[Sample report](https://h2-insight.congenialbrush256.chatgpt.site/?report=1)　·　[Source code](https://github.com/luoqihui-ai/h2-insight)　·　[Feedback](https://github.com/luoqihui-ai/h2-insight/issues)
 
 ## <img src="./assets/xiaoyan.svg" width="32" alt=""> [Xiaoyan 3.0](https://github.com/luoqihui-ai/xiaoyan-work) · Contract workspace
 
