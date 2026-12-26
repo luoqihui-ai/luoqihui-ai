@@ -1,12 +1,16 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hello-dark.svg">
-  <img src="./assets/hello.svg" width="100%" alt="你好，我是启启hui。AI 产品经理与创造者。">
-</picture>
+<p align="center">
+  <a href="https://luoqihui-ai.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hello-dark.svg">
+      <img src="./assets/hello.svg" width="100%" alt="你好，我是启启hui。AI 产品经理与创造者。">
+    </picture>
+  </a>
+</p>
 
 <div align="center">
   <p>我做「氢研智策」和「小砚」，也写 AI 产品笔记。</p>
+  <p><a href="https://luoqihui-ai.github.io/"><img src="./assets/website.svg" width="238" alt="访问个人网站" /></a></p>
   <p><code>AI 产品</code>　<code>交互设计</code>　<code>办公效率</code></p>
-  <p><a href="https://luoqihui-ai.github.io/"><strong>访问个人网站 ↗</strong></a></p>
   <sub><strong>简体中文</strong>　·　<a href="https://github.com/luoqihui-ai/luoqihui-ai/blob/main/README.en.md">English</a></sub>
 </div>
 

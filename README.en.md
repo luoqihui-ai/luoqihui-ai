@@ -1,12 +1,16 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hello-en-dark.svg">
-  <img src="./assets/hello-en.svg" width="100%" alt="Hi, I’m 启启hui. AI Product Manager and Creator.">
-</picture>
+<p align="center">
+  <a href="https://luoqihui-ai.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hello-en-dark.svg">
+      <img src="./assets/hello-en.svg" width="100%" alt="Hi, I’m 启启hui. AI Product Manager and Creator.">
+    </picture>
+  </a>
+</p>
 
 <div align="center">
   <p>I build H₂ Insight and Xiaoyan. I also write about AI product design.</p>
+  <p><a href="https://luoqihui-ai.github.io/"><img src="./assets/website-en.svg" width="262" alt="Visit my website" /></a></p>
   <p><code>AI Products</code>　<code>Interaction Design</code>　<code>Productivity</code></p>
-  <p><a href="https://luoqihui-ai.github.io/"><strong>Visit my website ↗</strong></a></p>
   <sub><a href="https://github.com/luoqihui-ai">简体中文</a>　·　<strong>English</strong></sub>
 </div>
 
