@@ -8,11 +8,19 @@
 </p>
 
 <div align="center">
-  <p>I build H₂ Insight and Xiaoyan. I also write about AI product design.</p>
+  <p>I build Jianwei Eval, H₂ Insight, and Xiaoyan. I also write about AI product design.</p>
   <p><a href="https://luoqihui-ai.github.io/"><img src="./assets/website-en.svg" width="262" alt="Visit my website" /></a></p>
   <p><code>AI Products</code>　<code>Interaction Design</code>　<code>Productivity</code></p>
   <sub><a href="https://github.com/luoqihui-ai">简体中文</a>　·　<strong>English</strong></sub>
 </div>
+
+## <img src="./assets/jianwei.svg" width="32" alt=""> [Jianwei Eval](https://luoqihui-ai.github.io/jianwei-eval/) · Agent evaluation workspace
+
+Two sample agents each pass 37 of 39 attempts. Did they miss the same cases? Run the side-by-side demo to find the four cases where their results differ. Compare each response with the scoring criteria and review the verdict.
+
+The demo simulates three rounds on 13 coupon scenarios. No API key is needed. Records stay in your browser.
+
+**[Try online (中文) ↗](https://luoqihui-ai.github.io/jianwei-eval/)**　·　[Comparison walkthrough](https://luoqihui-ai.github.io/#work/jianwei-eval/demo)　·　[Sample report](https://luoqihui-ai.github.io/jianwei-eval/#report)　·　[Repository](https://github.com/luoqihui-ai/jianwei-eval)　·　[Feedback](https://github.com/luoqihui-ai/jianwei-eval/issues)
 
 ## <img src="./assets/h2-insight.svg" width="32" alt=""> [H₂ Insight](https://h2-insight.congenialbrush256.chatgpt.site/) · Feasibility studies for hydrogen projects
 

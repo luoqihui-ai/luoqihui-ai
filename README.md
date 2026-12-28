@@ -8,11 +8,19 @@
 </p>
 
 <div align="center">
-  <p>我做「氢研智策」和「小砚」，也写 AI 产品笔记。</p>
+  <p>我做「见微评测」「氢研智策」和「小砚」，也写 AI 产品笔记。</p>
   <p><a href="https://luoqihui-ai.github.io/"><img src="./assets/website.svg" width="238" alt="访问个人网站" /></a></p>
   <p><code>AI 产品</code>　<code>交互设计</code>　<code>办公效率</code></p>
   <sub><strong>简体中文</strong>　·　<a href="https://github.com/luoqihui-ai/luoqihui-ai/blob/main/README.en.md">English</a></sub>
 </div>
+
+## <img src="./assets/jianwei.svg" width="32" alt=""> [见微评测](https://luoqihui-ai.github.io/jianwei-eval/) · Agent 评测工作台
+
+两位示例助手各跑了 39 轮，都通过了 37 轮。它们错在同样的题上吗？点「体验双 Agent 对比」，先试跑，再执行全量，就能看到 4 道结果不同的题。展开答卷，对照原文和评分标准，逐项复核。
+
+内置 13 道发券示例题，模拟评测无需密钥。记录保存在当前浏览器。
+
+**[在线体验 ↗](https://luoqihui-ai.github.io/jianwei-eval/)**　·　[对比演示](https://luoqihui-ai.github.io/#work/jianwei-eval/demo)　·　[示例报告](https://luoqihui-ai.github.io/jianwei-eval/#report)　·　[项目仓库](https://github.com/luoqihui-ai/jianwei-eval)　·　[反馈建议](https://github.com/luoqihui-ai/jianwei-eval/issues)
 
 ## <img src="./assets/h2-insight.svg" width="32" alt=""> [氢研智策](https://h2-insight.congenialbrush256.chatgpt.site/) · 氢能项目可研工作台
 
