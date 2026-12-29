@@ -42,6 +42,7 @@
 
 微信公众号「**启启hui**」
 
+- [AI 办公 Agent 越来越热，企业真正应该关注什么？](https://mp.weixin.qq.com/s/NWL_9P9fmRTt0WS4koRFnw)
 - [Claude Opus 5.6 和 Sonnet 5.6 正式发布，价格没涨，能力却炸裂了](https://mp.weixin.qq.com/s/rJf8QHrYXDb76XGpNCtNxQ)
 - [别再用一个大模型干所有的活了：我的 AI 模型选型调研](https://mp.weixin.qq.com/s/bFod-ckgJw3eLzbfF0k8aQ)
 - [IDE 的终局，不是更聪明的 IDE](https://mp.weixin.qq.com/s/52hm9MuBMdYrLTVAn8uDbA)

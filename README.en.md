@@ -42,6 +42,7 @@ Both routes lead to the same contract register. To plan renewals, select **Expir
 
 Published in Chinese on WeChat under **启启hui**.
 
+- [AI Office Agents Are Gaining Ground. What Should Companies Look For?](https://mp.weixin.qq.com/s/NWL_9P9fmRTt0WS4koRFnw)
 - [Claude Opus 5.6 and Sonnet 5.6 Are Here — A Big Leap in Capability at the Same Price](https://mp.weixin.qq.com/s/rJf8QHrYXDb76XGpNCtNxQ)
 - [Stop Using One Model for Everything — How I Compared AI Models for Different Tasks](https://mp.weixin.qq.com/s/bFod-ckgJw3eLzbfF0k8aQ)
 - [The Future of the IDE Isn’t a Smarter IDE](https://mp.weixin.qq.com/s/52hm9MuBMdYrLTVAn8uDbA)
