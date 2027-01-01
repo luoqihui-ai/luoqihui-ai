@@ -11,6 +11,10 @@
   <p>我做「像素泥」「见微评测」「氢研智策」和「小砚」，也写 AI 产品笔记。</p>
   <p><a href="https://luoqihui-ai.github.io/"><img src="./assets/website.svg" width="238" alt="访问个人网站" /></a></p>
   <p><code>AI 产品</code>　<code>交互设计</code>　<code>办公效率</code></p>
+  <p>
+    <a href="https://github.com/luoqihui-ai?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="48" height="48" alt="GitHub 成就 · Pull Shark" title="Pull Shark" /></a>&ensp;
+    <a href="https://github.com/luoqihui-ai?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="48" height="48" alt="GitHub 成就 · YOLO" title="YOLO" /></a>
+  </p>
   <sub><strong>简体中文</strong>　·　<a href="https://github.com/luoqihui-ai/luoqihui-ai/blob/main/README.en.md">English</a></sub>
 </div>
 

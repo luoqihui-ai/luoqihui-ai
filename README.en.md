@@ -11,6 +11,10 @@
   <p>I build XiangSuNi, Jianwei Eval, H₂ Insight, and Xiaoyan. I also write about AI product design.</p>
   <p><a href="https://luoqihui-ai.github.io/"><img src="./assets/website-en.svg" width="262" alt="Visit my website" /></a></p>
   <p><code>AI Products</code>　<code>Interaction Design</code>　<code>Productivity</code></p>
+  <p>
+    <a href="https://github.com/luoqihui-ai?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="48" height="48" alt="GitHub achievement — Pull Shark" title="Pull Shark" /></a>&ensp;
+    <a href="https://github.com/luoqihui-ai?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="48" height="48" alt="GitHub achievement — YOLO" title="YOLO" /></a>
+  </p>
   <sub><a href="https://github.com/luoqihui-ai">简体中文</a>　·　<strong>English</strong></sub>
 </div>
 
