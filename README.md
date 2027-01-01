@@ -12,6 +12,7 @@
   <p><a href="https://luoqihui-ai.github.io/"><img src="./assets/website.svg" width="238" alt="访问个人网站" /></a></p>
   <p><code>AI 产品</code>　<code>交互设计</code>　<code>办公效率</code></p>
   <p>
+    <a href="https://github.com/luoqihui-ai?achievement=quickdraw&amp;tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="48" height="48" alt="GitHub 成就 · Quickdraw" title="Quickdraw" /></a>&ensp;
     <a href="https://github.com/luoqihui-ai?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="48" height="48" alt="GitHub 成就 · Pull Shark" title="Pull Shark" /></a>&ensp;
     <a href="https://github.com/luoqihui-ai?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="48" height="48" alt="GitHub 成就 · YOLO" title="YOLO" /></a>
   </p>
