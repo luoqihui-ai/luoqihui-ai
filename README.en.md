@@ -8,7 +8,7 @@
 </p>
 
 <div align="center">
-  <p>I build XiangSuNi, Jianwei Eval, H₂ Insight, and Xiaoyan. I also write about AI product design.</p>
+  <p>I build Equity Research Desk, XiangSuNi, Jianwei Eval, H₂ Insight, and Xiaoyan. I also write about AI product design.</p>
   <p><a href="https://luoqihui-ai.github.io/"><img src="./assets/website-en.svg" width="262" alt="Visit my website" /></a></p>
   <p><code>AI Products</code>　<code>Interaction Design</code>　<code>Productivity</code></p>
   <p>
@@ -18,6 +18,14 @@
   </p>
   <sub><a href="https://github.com/luoqihui-ai">简体中文</a>　·　<strong>English</strong></sub>
 </div>
+
+## <img src="https://raw.githubusercontent.com/luoqihui-ai/equity-research-desk/main/frontend/app/icon.svg" width="32" alt=""> [Equity Research Desk · 金融投研工作台](https://luoqihui-ai.github.io/equity-research-desk/) · Financial statements and peer analysis
+
+Why did CATL’s overall gross margin rise when margins fell in both battery segments? Select **查看拆解** and then **+1.969** to follow the calculation back to the original annual report.
+
+Compare three companies, save charts, and keep notes in your browser. The demo uses precomputed results from public filings and runs without an account or a live AI model.
+
+**[Try online (中文) ↗](https://luoqihui-ai.github.io/equity-research-desk/)**　·　[Source code](https://github.com/luoqihui-ai/equity-research-desk)　·　[Download](https://github.com/luoqihui-ai/equity-research-desk/archive/refs/heads/main.zip)　·　[Feedback](https://github.com/luoqihui-ai/equity-research-desk/issues)
 
 ## <img src="./assets/xiangsuni.svg" width="32" alt=""> [XiangSuNi · 像素泥](https://luoqihui-ai.github.io/xiangsuni/) · AI website builder
 
