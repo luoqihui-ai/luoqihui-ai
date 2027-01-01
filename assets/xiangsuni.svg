@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="像素泥">
+  <path fill="#284CEF" fill-rule="evenodd" d="M3 40C3 23 15.3 9 32.6 9H36Q40 9 40 13V19Q40 23 44 23H48Q52 23 52 27V31C52 35.2 61 36 61 45.3C61 53.7 53.8 59 44.4 59H21C10.3 59 3 52 3 40Z
+    M19 32a3.5 3.5 0 0 1 7 0v6a3.5 3.5 0 0 1-7 0Z
+    M34 32a3.5 3.5 0 0 1 7 0v6a3.5 3.5 0 0 1-7 0Z"/>
+  <path fill="#819DFF" d="M50 4h8q3 0 3 3v8q0 3-3 3h-8q-3 0-3-3V7q0-3 3-3Z"/>
+</svg>

@@ -8,11 +8,19 @@
 </p>
 
 <div align="center">
-  <p>I build Jianwei Eval, H₂ Insight, and Xiaoyan. I also write about AI product design.</p>
+  <p>I build XiangSuNi, Jianwei Eval, H₂ Insight, and Xiaoyan. I also write about AI product design.</p>
   <p><a href="https://luoqihui-ai.github.io/"><img src="./assets/website-en.svg" width="262" alt="Visit my website" /></a></p>
   <p><code>AI Products</code>　<code>Interaction Design</code>　<code>Productivity</code></p>
   <sub><a href="https://github.com/luoqihui-ai">简体中文</a>　·　<strong>English</strong></sub>
 </div>
+
+## <img src="./assets/xiangsuni.svg" width="32" alt=""> [XiangSuNi · 像素泥](https://luoqihui-ai.github.io/xiangsuni/) · AI website builder
+
+How do you tell an AI exactly which headline to change? Click it. Pick a template, select an element in the preview, and describe your edit. Compare versions and download the result as a standalone HTML file.
+
+Try the templates without an account or API key. Connect your own vision model to use a screenshot as a design reference.
+
+**[Try online (中文) ↗](https://luoqihui-ai.github.io/xiangsuni/)**　·　[Source code](https://github.com/luoqihui-ai/xiangsuni)　·　[Download](https://github.com/luoqihui-ai/xiangsuni/archive/refs/heads/main.zip)　·　[Feedback](https://github.com/luoqihui-ai/xiangsuni/issues)
 
 ## <img src="./assets/jianwei.svg" width="32" alt=""> [Jianwei Eval](https://luoqihui-ai.github.io/jianwei-eval/) · Agent evaluation workspace
 
