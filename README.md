@@ -8,7 +8,7 @@
 </p>
 
 <div align="center">
-  <p>我做「像素泥」「见微评测」「氢研智策」和「小砚」，也写 AI 产品笔记。</p>
+  <p>我做「金融投研工作台」「像素泥」「见微评测」「氢研智策」和「小砚」，也写 AI 产品笔记。</p>
   <p><a href="https://luoqihui-ai.github.io/"><img src="./assets/website.svg" width="238" alt="访问个人网站" /></a></p>
   <p><code>AI 产品</code>　<code>交互设计</code>　<code>办公效率</code></p>
   <p>
@@ -18,6 +18,14 @@
   </p>
   <sub><strong>简体中文</strong>　·　<a href="https://github.com/luoqihui-ai/luoqihui-ai/blob/main/README.en.md">English</a></sub>
 </div>
+
+## <img src="https://raw.githubusercontent.com/luoqihui-ai/equity-research-desk/main/frontend/app/icon.svg" width="32" alt=""> [金融投研工作台](https://luoqihui-ai.github.io/equity-research-desk/) · 财报分析与同行比较
+
+宁德时代的动力电池和储能电池毛利率都降了，为什么公司整体毛利率反而上升？点「查看拆解」，再点表里的「+1.969」，就能沿着计算过程查回年报原页。
+
+用公开样例比较三家同行，也可以发起研究、收藏图表、写笔记。免登录，记录保存在当前浏览器。体验版使用预先计算的结果，未接入大模型。
+
+**[在线体验 ↗](https://luoqihui-ai.github.io/equity-research-desk/)**　·　[查看源码](https://github.com/luoqihui-ai/equity-research-desk)　·　[下载项目](https://github.com/luoqihui-ai/equity-research-desk/archive/refs/heads/main.zip)　·　[反馈建议](https://github.com/luoqihui-ai/equity-research-desk/issues)
 
 ## <img src="./assets/xiangsuni.svg" width="32" alt=""> [像素泥](https://luoqihui-ai.github.io/xiangsuni/) · AI 建站工作台
 
